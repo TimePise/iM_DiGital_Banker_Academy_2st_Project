@@ -1,2 +1,4 @@
-# iM_DiGital_Banker_Academy_2st_Project
-[iM뱅크 6기][4조] 머신러닝 모델 기반 자유 주제 팀 프로젝트
+원활한 코드 실행을 위해 
+data 디렉토리 내 iM뱅크 데이터셋을 넣어야 합니다
+
+파일명: imbank_data.csv
